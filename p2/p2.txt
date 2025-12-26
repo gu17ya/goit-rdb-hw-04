@@ -1,0 +1,25 @@
+-- Authors
+INSERT INTO authors (author_name)
+VALUES ('George Orwell'), ('J.K. Rowling');
+
+-- Genres
+INSERT INTO genres (genre_name)
+VALUES ('Dystopian'), ('Fantasy');
+
+-- Books
+INSERT INTO books (title, publication_year, author_id, genre_id)
+VALUES 
+('1984', 1949, 1, 1),
+('Harry Potter', 1997, 2, 2);
+
+-- Users
+INSERT INTO users (username, email)
+VALUES 
+('ivan_petrenko', 'ivan@email.com'),
+('olga_koval', 'olga@email.com');
+
+-- Borrowed books
+INSERT INTO borrowed_books (book_id, user_id, borrow_date, return_date)
+VALUES 
+(1, 1, '2024-01-10', '2024-01-20'),
+(2, 2, '2024-02-01', NULL);
